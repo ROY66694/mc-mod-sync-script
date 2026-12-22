@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.23.2",
-  "notes": "新增云端模组仓库（同步密码加密）：大厅云端补全缺失/旧版模组",
-  "zipUrl": "https://aka.doubaocdn.com/s/mKhJctmAmO",
-  "sha256": "8c4b6899180819bbb4f8195c4a4ff13d3cc2b2454b6fcff277273cfad56e10cc"
+  "version": "2026.12.23.3",
+  "notes": "新增云端模组仓库（同步密码加密）：大厅云端补全缺失/旧版模组；jsDelivr 镜像强制刷新",
+  "zipUrl": "https://aka.doubaocdn.com/s/6KJcnJXjtl",
+  "sha256": "27d6f431d36f2d198064efd82586813b8171525adc3244c26fe51edd8ff7ffe9"
 }
