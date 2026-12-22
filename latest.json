@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.23.3",
-  "notes": "新增云端模组仓库（同步密码加密）：大厅云端补全缺失/旧版模组；jsDelivr 镜像强制刷新",
-  "zipUrl": "https://aka.doubaocdn.com/s/6KJcnJXjtl",
-  "sha256": "27d6f431d36f2d198064efd82586813b8171525adc3244c26fe51edd8ff7ffe9"
+  "version": "2026.12.23.4",
+  "notes": "新增大厅「检查更新」按钮：有云端更新弹窗可一键下载，无更新顶部小提示；检查时强制刷新云端清单",
+  "zipUrl": "https://aka.doubaocdn.com/s/U55KMJDY8P",
+  "sha256": "dcfb64ae4279e90e81c87aaff7a4e0d38a242a5fa1c99e5a4c8415deac7ba949"
 }
