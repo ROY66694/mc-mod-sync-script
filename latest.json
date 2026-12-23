@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.23.7",
-  "notes": "脚本端界面改为 Windows 原生 WinForms 单进程（不再使用浏览器/ui.html）：启动更快、内存占用更低；MC 目录使用系统原生文件夹选择框；保留房间同步、模组勾选、云端更新、脚本更新/推送、高级功能与全员存档备份",
-  "zipUrl": "https://aka.doubaocdn.com/s/7ehHgVLlOE",
-  "sha256": "341ec76821931ba449378778c5d597af2a2b53ce767dcdbbd370e2fe2596f597"
+  "version": "2026.12.23.8",
+  "notes": "同步/云端补全/检查更新时识别同一 modid 的新旧版本：发起方只发送最新版，接收方旧版本先备份到 backup 再清理；未勾选和无关 jar 保持不动",
+  "zipUrl": "https://aka.doubaocdn.com/s/sy53bkcN8v",
+  "sha256": "9c58e2f8db34adf31caab86f2a2f09b8ee75a476186b5f281c07328ddd5de47c"
 }
