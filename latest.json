@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.23.4",
-  "notes": "新增大厅「检查更新」按钮：有云端更新弹窗可一键下载，无更新顶部小提示；检查时强制刷新云端清单",
-  "zipUrl": "https://aka.doubaocdn.com/s/U55KMJDY8P",
-  "sha256": "dcfb64ae4279e90e81c87aaff7a4e0d38a242a5fa1c99e5a4c8415deac7ba949"
+  "version": "2026.12.23.5",
+  "notes": "新增「检查脚本更新」按钮与手动安装；大厅可把当前脚本推送给房间成员；更新包兼容嵌套目录；GitHub 直连失败时可由已更新成员局域网推送",
+  "zipUrl": "https://aka.doubaocdn.com/s/dZTyqwU2K5",
+  "sha256": "2b24a5a417e44da6ad5f4fb47160b5c190624474a551ce47b50425304827279a"
 }
