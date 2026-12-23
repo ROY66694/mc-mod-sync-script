@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.23.6",
-  "notes": "新增大厅「高级功能」：需本机密码进入，可修改密码；支持扫描全员世界并备份所选世界 + mods + config + resourcepacks 到发起者电脑；成员端无需确认；备份结果按成员列出",
-  "zipUrl": "https://aka.doubaocdn.com/s/VDBKlcAs5h",
-  "sha256": "148207bbd22d651adbff64450e1699ca32309199b5e149e215f855b0bbd7ba99"
+  "version": "2026.12.23.7",
+  "notes": "脚本端界面改为 Windows 原生 WinForms 单进程（不再使用浏览器/ui.html）：启动更快、内存占用更低；MC 目录使用系统原生文件夹选择框；保留房间同步、模组勾选、云端更新、脚本更新/推送、高级功能与全员存档备份",
+  "zipUrl": "https://aka.doubaocdn.com/s/7ehHgVLlOE",
+  "sha256": "341ec76821931ba449378778c5d597af2a2b53ce767dcdbbd370e2fe2596f597"
 }
