@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.23.8",
-  "notes": "同步/云端补全/检查更新时识别同一 modid 的新旧版本：发起方只发送最新版，接收方旧版本先备份到 backup 再清理；未勾选和无关 jar 保持不动",
-  "zipUrl": "https://aka.doubaocdn.com/s/sy53bkcN8v",
-  "sha256": "9c58e2f8db34adf31caab86f2a2f09b8ee75a476186b5f281c07328ddd5de47c"
+  "version": "2026.12.23.9",
+  "notes": "修复云端补全/检查更新未清理旧版：云端清单按 modid 只取最新版，本地同 modid 旧 jar 备份后清理；自动发布脚本也会忽略第三方目录混入的自制模组旧版",
+  "zipUrl": "https://aka.doubaocdn.com/s/GSHKq3GgsI",
+  "sha256": "8fc4e301d0ad4e51df7e75d3af1257a1f55f6f0079e6bd4a318770143289beeb"
 }
