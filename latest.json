@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.23.9",
-  "notes": "修复云端补全/检查更新未清理旧版：云端清单按 modid 只取最新版，本地同 modid 旧 jar 备份后清理；自动发布脚本也会忽略第三方目录混入的自制模组旧版",
-  "zipUrl": "https://aka.doubaocdn.com/s/GSHKq3GgsI",
-  "sha256": "8fc4e301d0ad4e51df7e75d3af1257a1f55f6f0079e6bd4a318770143289beeb"
+  "version": "2026.12.24.1",
+  "notes": "修复局域网同步失败：读取模组清单 404 时兼容绝对地址请求并提供备用路径重试，失败日志会记录具体请求地址",
+  "zipUrl": "https://aka.doubaocdn.com/s/UEQeziMT3a",
+  "sha256": "8f8b91f9d76b02620418ee2670c532c24ce4bcd58837f559800b82332681d41a"
 }
