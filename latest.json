@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.24.2",
-  "notes": "根治局域网同步 404：取消 TCP 端口复用，避免请求落到别的程序；HTTP 25569 被占用时自动改用 25570–25599 并广播实际端口",
-  "zipUrl": "https://aka.doubaocdn.com/s/8WkggXI8HJ",
-  "sha256": "2e054bb7a93963996096e3bea98075e43e68e84123392105828aee66d588b4dc"
+  "version": "2026.12.24.3",
+  "notes": "修复 v2026.12.24.2 启动失败：移除独占端口设置，25569 被占用时直接由系统分配空闲端口并在成员广播里携带实际端口",
+  "zipUrl": "https://aka.doubaocdn.com/s/MqQKSyabIA",
+  "sha256": "ad883d3f2764a0a4405cce4a4fb3e74d83638da928b577ab6c7ca6d816e043d5"
 }
